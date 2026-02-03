@@ -1,0 +1,2 @@
+# Dark-Energy-as-Thermodynamic-Emergence-Relational-Geometry
+Dark Energy as Thermodynamic Emergence from Relational Geometry The work situates itself in the relationalist tradition revitalized by Brazilian contributions to mathematical physics and conceptual foundations, offering a well-grounded alternative to ΛCDM that preserves its phenomenological successes while resolving fundamental conceptual problems.
